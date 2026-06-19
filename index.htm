@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MPI Bola Basket Kelas XII</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.container{
+    width:1600px;
+    aspect-ratio:16/9;
+    background:#f8fafc;
+    border-radius:25px;
+    overflow:hidden;
+    display:flex;
+    box-shadow:0 15px 50px rgba(0,0,0,0.3);
+}
+
+.left-panel{
+    width:50%;
+    padding:25px;
+    overflow-y:auto;
+    background:#ffffff;
+}
+
+.right-panel{
+    width:50%;
+    background:#0f172a;
+    display:flex;
+    flex-direction:column;
+}
+
+.header{
+    background:linear-gradient(135deg,#2563eb,#1d4ed8);
+    color:white;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:20px;
+}
+
+.header h1{
+    font-size:38px;
+    font-weight:700;
+}
+
+.header p{
+    opacity:0.9;
+}
+
+.author{
+    margin-top:10px;
+    font-size:14px;
+}
+
+.card{
+    background:white;
+    border-radius:18px;
+    padding:20px;
+    margin-bottom:15px;
+    border-left:6px solid #2563eb;
+    box-shadow:0 5px 15px rgba(0,0,0,0.08);
+}
+
+.card h2{
+    color:#1e3a8a;
+    margin-bottom:12px;
+}
+
+.card ul{
+    padding-left:20px;
+}
+
+.card li{
+    margin-bottom:8px;
+}
+
+.material{
+    border-left-color:#10b981;
+}
+
+.material h2{
+    color:#047857;
+}
+
+.quiz{
+    border-left-color:#f59e0b;
+}
+
+.quiz h2{
+    color:#b45309;
+}
+
+.question{
+    margin-bottom:18px;
+}
+
+.question p{
+    font-weight:600;
+    margin-bottom:8px;
+}
+
+.option{
+    margin-left:10px;
+    font-size:14px;
+}
+
+.sim-header{
+    padding:20px;
+    background:linear-gradient(135deg,#1e40af,#2563eb);
+    color:white;
+    text-align:center;
+}
+
+.sim-header h2{
+    font-size:28px;
+}
+
+.iframe-container{
+    flex:1;
+    padding:15px;
+}
+
+.iframe-container iframe{
+    width:100%;
+    height:100%;
+    border:none;
+    border-radius:15px;
+    background:white;
+}
+
+.footer{
+    padding:10px;
+    text-align:center;
+    color:white;
+    font-size:13px;
+    background:#0b1120;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- KIRI -->
+    <div class="left-panel">
+
+        <div class="header">
+            <h1>🏀 BOLA BASKET</h1>
+            <p>Media Pembelajaran Interaktif Kelas XII SMA - Fase F</p>
+            <div class="author">
+                Penyusun: <b>Gede Hari Wijaya, S.Pd.</b><br>
+                SMAN 1 Tejakula
+            </div>
+        </div>
+
+        <div class="card">
+            <h2>🎯 Tujuan Pembelajaran</h2>
+            <ul>
+                <li>Mengidentifikasi keterampilan gerak spesifik bola basket.</li>
+                <li>Menganalisis teknik dasar permainan bola basket.</li>
+                <li>Mengevaluasi efektivitas penerapan keterampilan gerak.</li>
+                <li>Menerapkan strategi permainan dalam situasi pertandingan.</li>
+            </ul>
+        </div>
+
+        <div class="card material">
+            <h2>📚 Uraian Materi</h2>
+            <p>
+                Materi meliputi teknik dasar bola basket yaitu:
+                dribbling, passing, shooting, pivot, rebound,
+                serta strategi penyerangan dan pertahanan.
+                Peserta didik juga mempelajari penerapan teknik
+                dalam permainan sesungguhnya.
+            </p>
+        </div>
+
+        <div class="card quiz">
+            <h2>📝 Evaluasi (10 Soal Pilihan Ganda)</h2>
+
+            <div class="question">
+                <p>1. Teknik menggiring bola disebut...</p>
+                <div class="option">A. Passing</div>
+                <div class="option">B. Shooting</div>
+                <div class="option">C. Dribbling ✔</div>
+                <div class="option">D. Rebound</div>
+                <div class="option">E. Pivot</div>
+            </div>
+
+            <div class="question">
+                <p>2. Jumlah pemain inti dalam satu tim adalah...</p>
+                <div class="option">A. 4</div>
+                <div class="option">B. 5 ✔</div>
+                <div class="option">C. 6</div>
+                <div class="option">D. 7</div>
+                <div class="option">E. 8</div>
+            </div>
+
+            <div class="question">
+                <p>3. Teknik mengoper bola disebut...</p>
+                <div class="option">A. Dribbling</div>
+                <div class="option">B. Rebound</div>
+                <div class="option">C. Shooting</div>
+                <div class="option">D. Passing ✔</div>
+                <div class="option">E. Lay-up</div>
+            </div>
+
+            <div class="question">
+                <p>4. Teknik memasukkan bola ke ring disebut...</p>
+                <div class="option">A. Shooting ✔</div>
+                <div class="option">B. Passing</div>
+                <div class="option">C. Pivot</div>
+                <div class="option">D. Dribbling</div>
+                <div class="option">E. Rebound</div>
+            </div>
+
+            <div class="question">
+                <p>5. Pivot bertujuan untuk...</p>
+                <div class="option">A. Menembak</div>
+                <div class="option">B. Mengubah arah ✔</div>
+                <div class="option">C. Mengoper</div>
+                <div class="option">D. Menggiring</div>
+                <div class="option">E. Bertahan</div>
+            </div>
+
+            <div class="question">
+                <p>6. Nilai tembakan dari luar garis tiga angka adalah...</p>
+                <div class="option">A. 1</div>
+                <div class="option">B. 2</div>
+                <div class="option">C. 3 ✔</div>
+                <div class="option">D. 4</div>
+                <div class="option">E. 5</div>
+            </div>
+
+            <div class="question">
+                <p>7. Rebound adalah...</p>
+                <div class="option">A. Operan</div>
+                <div class="option">B. Tembakan</div>
+                <div class="option">C. Pantulan bola ✔</div>
+                <div class="option">D. Pivot</div>
+                <div class="option">E. Pelanggaran</div>
+            </div>
+
+            <div class="question">
+                <p>8. Pelanggaran berjalan sambil membawa bola tanpa dribble disebut...</p>
+                <div class="option">A. Foul</div>
+                <div class="option">B. Traveling ✔</div>
+                <div class="option">C. Jump Ball</div>
+                <div class="option">D. Blocking</div>
+                <div class="option">E. Charging</div>
+            </div>
+
+            <div class="question">
+                <p>9. Lay-up dilakukan dengan...</p>
+                <div class="option">A. Dua langkah dan tembakan ✔</div>
+                <div class="option">B. Operan jauh</div>
+                <div class="option">C. Rebound</div>
+                <div class="option">D. Pivot</div>
+                <div class="option">E. Bertahan</div>
+            </div>
+
+            <div class="question">
+                <p>10. Tujuan utama permainan bola basket adalah...</p>
+                <div class="option">A. Menggiring bola</div>
+                <div class="option">B. Mengoper bola</div>
+                <div class="option">C. Memasukkan bola ke ring lawan ✔</div>
+                <div class="option">D. Merebut bola</div>
+                <div class="option">E. Melakukan rebound</div>
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- KANAN -->
+    <div class="right-panel">
+
+        <div class="sim-header">
+            <h2>🏀 Simulasi Bola Basket 3D / AR</h2>
+            <p>Media Interaktif Assemblr Edu</p>
+        </div>
+
+        <div class="iframe-container">
+
+            <iframe
+            src="https://viewer.assemblrworld.com/Embed/-XGoXkVcfpYsGzGt57ks"
+            allow="camera; microphone; gyroscope; accelerometer; magnetometer; xr-spatial-tracking; fullscreen"
+            allowfullscreen>
+            </iframe>
+
+        </div>
+
+        <div class="footer">
+            SMAN 1 Tejakula | Media Pembelajaran Interaktif PJOK Fase F
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
